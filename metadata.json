@@ -1,0 +1,6 @@
+{
+  "name": "LOOP — Portable Music Recorder",
+  "description": "Record music easily on the go with LOOP, an ultra-compact portable audio recorder with 60h battery life and 300+ presets and effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
